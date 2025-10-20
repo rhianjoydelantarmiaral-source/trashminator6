@@ -1,0 +1,146 @@
+// script.js
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  document.getElementById('formMessage').textContent = "Thank you! Your message has been sent.";
+  this.reset();
+});<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trashminator 6 Invention</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Welcome to Trashminator 6!</h1>
+    <p>The invention that helps clean up trash harming the Earth.</p>
+    <img src="https://source.unsplash.com/600x300/?recycle,trash" alt="Trash Cleaning">
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Trashminator 6</h2>
+    <p>Trashminator 6 is an innovative device designed to collect, sort, and recycle trash efficiently, keeping our planet clean and safe for future generations.</p>
+    <img src="https://source.unsplash.com/600x300/?environment,cleaning" alt="Environment Clean">
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Trashminator 6. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+header {
+  background: #1E90FF; /* Blue theme */
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 50px;
+  text-align: center;
+}
+
+#home {
+  background: #e6f2ff;
+}
+
+#about {
+  background: #cce0ff;
+}
+
+#contact {
+  background: #e6f2ff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input, textarea {
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background: #1E90FF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0f78d1;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1E90FF;
+  color: white;
+}
